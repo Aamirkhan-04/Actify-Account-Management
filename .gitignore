@@ -1,0 +1,23 @@
+# Java / Spring Boot
+**/target/
+**/build/
+
+# Node / React
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Environment files
+.env
+.env.*
+*.local
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
