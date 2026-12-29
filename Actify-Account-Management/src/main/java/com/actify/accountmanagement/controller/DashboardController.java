@@ -14,7 +14,10 @@ import lombok.RequiredArgsConstructor;
 @RestController
 @RequestMapping("/api/dashboard")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://actify-account-management.vercel.app"
+	})
 public class DashboardController {
 
 	private final DashboardService dashboardService;

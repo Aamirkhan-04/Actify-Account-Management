@@ -11,7 +11,7 @@ import {
     MoreHorizontal,
 } from "lucide-react";
 
-const API_URL = "http://localhost:8080/api/accounts";
+const API_URL = "https://actify-account-management.onrender.com/api/accounts";
 
 const initialForm = {
     accountName: "",

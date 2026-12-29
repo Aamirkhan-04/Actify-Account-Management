@@ -25,7 +25,10 @@ import lombok.RequiredArgsConstructor;
 @RestController
 @RequestMapping("/api/accounts")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://actify-account-management.vercel.app"
+	})
 public class AccountController {
 
 	private final AccountService accountService;

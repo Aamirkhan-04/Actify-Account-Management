@@ -11,7 +11,7 @@ import {
     ArrowUpRight,
 } from "lucide-react";
 
-const API_URL = "http://localhost:8080/api/dashboard";
+const API_URL = "https://actify-account-management.onrender.com/api/dashboard";
 
 function Dashboard() {
     const [dashboardData, setDashboardData] = useState(null);
