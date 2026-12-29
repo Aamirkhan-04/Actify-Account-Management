@@ -27,7 +27,7 @@ import lombok.RequiredArgsConstructor;
 @RequiredArgsConstructor
 @CrossOrigin(origins = {
 	    "http://localhost:5173",
-	    "https://actify-account-management-diphfd56s.vercel.app"
+	    "https://actify-account-management-bay.vercel.app"
 	})
 public class AccountController {
 
